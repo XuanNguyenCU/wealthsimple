@@ -1,8 +1,0 @@
-"date","transaction","description","amount","balance","currency"
-"2025-08-04","SELL","NVDA - NVIDIA Corp: Sold 3.0000 shares (executed at 2025-08-01), FX Rate: 1.3517","709.69","3349.6","CAD"
-"2025-08-04","LOAN","AMZN - Amazon.com Inc.: 2.0000 Shares on loan (executed at 2025-08-04)","0.0","3349.6","AMZN"
-"2025-08-05","RECALL","AMZN - Amazon.com Inc.: Loan of 1.0000 shares terminated (executed at 2025-08-05)","0.0","3349.6","AMZN"
-"2025-08-06","RECALL","AMZN - Amazon.com Inc.: Loan of 1.0000 shares terminated (executed at 2025-08-06)","0.0","3349.6","AMZN"
-"2025-08-12","SELL","NVDA - NVIDIA Corp: Sold 1.0000 shares (executed at 2025-08-11), FX Rate: 1.3525","247.51","3597.11","CAD"
-"2025-08-12","SELL","GOOGL - Alphabet Inc (Class A): Sold 1.0000 shares (executed at 2025-08-11), FX Rate: 1.3528","270.58","3867.69","CAD"
-"2025-08-15","FPLINT","Stock lending monthly interest payment, FX Rate: 1.3737","0.01","3867.7","CAD"
