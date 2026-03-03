@@ -1,0 +1,3 @@
+"date","transaction","description","amount","balance","currency"
+"2025-11-21","SELL","NVDA - NVIDIA Corp: Sold 1.0000 shares (executed at 2025-11-20), FX Rate: 1.3790","272.48","4943.47","CAD"
+"2025-11-24","BUY","NVDA - NVIDIA Corp: Bought 2.0000 shares (executed at 2025-11-21), FX Rate: 1.4387","-506.45","4437.02","CAD"

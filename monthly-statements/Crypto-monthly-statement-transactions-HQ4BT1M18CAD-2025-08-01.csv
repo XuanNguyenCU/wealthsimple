@@ -1,0 +1,3 @@
+"date","transaction","description","amount","balance","currency"
+"2025-08-07","SELL","Sale of 0.2200000000 ETH (executed at 2025-08-07), FX Rate: 1.3732","1175.04","3607.05","CAD"
+"2025-08-07","FEE","Trading fee for sale of 0.2200000000 ETH (executed at 2025-08-07), FX Rate: 1.3732","-17.14","3589.91","CAD"

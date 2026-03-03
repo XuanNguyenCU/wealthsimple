@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+python-dateutil>=2.8
+matplotlib>=3.7
+markdown>=3.5

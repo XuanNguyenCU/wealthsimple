@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Wealthsimple Ops Copilot (Local)</title>
+<link rel='stylesheet' href='styles.css'/>
+</head>
+<body>
+  <div class='container'>
+    
+<div class='header'>
+  <div><a href='index.html'>&larr; Home</a></div>
+  <h1 style='margin:0'>Action Pack</h1>
+  <small><a href='daily_brief.html'>Daily Brief</a> &nbsp;|&nbsp; <a href='monthly_summary.html'>Monthly Summary</a> &nbsp;|&nbsp; <a href='action_pack.html'>Action Pack</a> &nbsp;|&nbsp; <a href='anomaly_report.html'>Anomaly Report</a></small>
+</div>
+<div class='card'>
+<h1>Action Pack (2025-12-01 to 2026-01-30)</h1>
+<p>This is a <em>draft</em> operational checklist. <strong>Do not execute trades automatically.</strong></p>
+<h2>1) Trades requiring human review (critical human decision)</h2>
+<p><strong>Boundary:</strong> trades/sells can create tax and market risk. The AI can draft memos, but you decide and execute.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Account</th>
+<th>Currency</th>
+<th>Tx</th>
+<th>Symbol</th>
+<th style="text-align: right;">Amount</th>
+<th>Event ID</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-12-16</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>HXQ</td>
+<td style="text-align: right;">502.15</td>
+<td>8110392910477287256</td>
+<td>HXQ - Global X Nasdaq-100 Index Corporate Class ETF: Sold 5.0000 shares (execute</td>
+</tr>
+<tr>
+<td>2025-12-16</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>VFV</td>
+<td style="text-align: right;">4,200.00</td>
+<td>5480657226429580916</td>
+<td>VFV - Vanguard S&amp;P 500 Index ETF: Sold 25.0000 shares (executed at 2025-12-15)</td>
+</tr>
+<tr>
+<td>2026-01-08</td>
+<td>Non-registered</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>AMZN</td>
+<td style="text-align: right;">2,328.20</td>
+<td>14937398652284297804</td>
+<td>AMZN - Amazon.com Inc.: Sold 7.0000 shares at $245.00 per share (executed at 202</td>
+</tr>
+<tr>
+<td>2026-01-08</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>SVR</td>
+<td style="text-align: right;">-3,648.00</td>
+<td>9833977182467822205</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Bought 100.0000 shares at $36</td>
+</tr>
+<tr>
+<td>2026-01-08</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>PSLV</td>
+<td style="text-align: right;">-1,795.50</td>
+<td>12537405951857663397</td>
+<td>PSLV - Sprott Physical Silver Trust: Bought 50.0000 shares at $35.91 per share (</td>
+</tr>
+<tr>
+<td>2026-01-14</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>SVR</td>
+<td style="text-align: right;">-8,332.00</td>
+<td>6036790248175744960</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Bought 200.0000 shares at $41</td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>SCZ</td>
+<td style="text-align: right;">-4,725.00</td>
+<td>14592747806508130595</td>
+<td>SCZ - Santacruz Silver Mining Limited: Bought 300.0000 shares at $15.75 per shar</td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>SVR</td>
+<td style="text-align: right;">-2,075.50</td>
+<td>13725265762772336598</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Bought 50.0000 shares at $41.</td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>CVE</td>
+<td style="text-align: right;">152.28</td>
+<td>5840867934625185282</td>
+<td>CVE - Cenovus Energy Inc.: Sold 6.0000 shares at $25.38 per share (executed at 2</td>
+</tr>
+<tr>
+<td>2026-01-19</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>CVE</td>
+<td style="text-align: right;">25.38</td>
+<td>2868967521065832184</td>
+<td>CVE - Cenovus Energy Inc.: Sold 1.0000 shares at $25.38 per share (executed at 2</td>
+</tr>
+<tr>
+<td>2026-01-23</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>SCZ</td>
+<td style="text-align: right;">1,973.00</td>
+<td>11930650011940828660</td>
+<td>SCZ - Santacruz Silver Mining Limited: Sold 100.0000 shares at $19.73 per share</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>TD</td>
+<td style="text-align: right;">2,603.00</td>
+<td>14663059445492344726</td>
+<td>TD - The Toronto-Dominion Bank: Sold 20.0000 shares at $130.15 per share (execut</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>HXT</td>
+<td style="text-align: right;">2,152.25</td>
+<td>14886971698130126108</td>
+<td>HXT - Global X S&amp;P/TSX 60 Index Corporate Class ETF: Sold 25.0000 shares at $86.</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>Non-registered</td>
+<td>USD</td>
+<td>SELL</td>
+<td>NVDA</td>
+<td style="text-align: right;">374.34</td>
+<td>8814405276428466675</td>
+<td>NVDA - NVIDIA Corp: Sold 2.0000 shares at $187.17 per share (executed at 2026-01</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>VFV</td>
+<td style="text-align: right;">8,405.00</td>
+<td>17258683513698062042</td>
+<td>VFV - Vanguard S&amp;P 500 Index ETF: Sold 50.0000 shares at $168.10 per share (exec</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>SCZ</td>
+<td style="text-align: right;">2,134.00</td>
+<td>17660260740587569665</td>
+<td>SCZ - Santacruz Silver Mining Limited: Sold 100.0000 shares at $21.34 per share</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>BNS</td>
+<td style="text-align: right;">1,027.30</td>
+<td>14009720481904989394</td>
+<td>BNS - Bank of Nova Scotia: Sold 10.0000 shares at $102.73 per share (executed at</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>SVR</td>
+<td style="text-align: right;">7,657.01</td>
+<td>5636664404800404453</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Sold 150.0000 shares at $51.0</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>SVR</td>
+<td style="text-align: right;">4,968.00</td>
+<td>17435295691842571585</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Sold 100.0000 shares at $49.6</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>III</td>
+<td style="text-align: right;">-1,322.00</td>
+<td>671792657553926706</td>
+<td>III - Imperial Metals Corp.: Bought 100.0000 shares at $13.22 per share (execute</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>LUN</td>
+<td style="text-align: right;">-3,503.00</td>
+<td>480573978231850638</td>
+<td>LUN - Lundin Mining Corp.: Bought 100.0000 shares at $35.03 per share (executed</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>PSLV</td>
+<td style="text-align: right;">2,390.50</td>
+<td>10178364284065461432</td>
+<td>PSLV - Sprott Physical Silver Trust: Sold 50.0000 shares at $47.81 per share (ex</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>SVR</td>
+<td style="text-align: right;">4,941.00</td>
+<td>12945689055164575669</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Sold 100.0000 shares at $49.4</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>SCZ</td>
+<td style="text-align: right;">2,100.00</td>
+<td>12077592650525180815</td>
+<td>SCZ - Santacruz Silver Mining Limited: Sold 100.0000 shares at $21.00 per share</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>HSLV</td>
+<td style="text-align: right;">-2,097.00</td>
+<td>8949923345617997505</td>
+<td>HSLV - Highlander Silver Corp: Bought 300.0000 shares at $6.99 per share (execut</td>
+</tr>
+<tr>
+<td>2026-01-28</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>TECK.B</td>
+<td style="text-align: right;">-3,820.50</td>
+<td>13569517047062917175</td>
+<td>TECK.B - Teck Resources Ltd (Class B): Bought 50.0000 shares at $76.41 per share</td>
+</tr>
+<tr>
+<td>2026-01-29</td>
+<td>FHSA</td>
+<td>CAD</td>
+<td>SELL</td>
+<td>CNQ</td>
+<td style="text-align: right;">1,003.00</td>
+<td>18008526031399038164</td>
+<td>CNQ - Canadian Natural Resources Ltd.: Sold 20.0000 shares at $50.15 per share (</td>
+</tr>
+<tr>
+<td>2026-01-29</td>
+<td>Non-registered</td>
+<td>USD</td>
+<td>SELL</td>
+<td>AMZN</td>
+<td style="text-align: right;">494.00</td>
+<td>12535648725127186159</td>
+<td>AMZN - Amazon.com Inc.: Sold 2.0000 shares at $247.00 per share (executed at 202</td>
+</tr>
+<tr>
+<td>2026-01-29</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>SVR</td>
+<td style="text-align: right;">-5,350.00</td>
+<td>2883548455144082427</td>
+<td>SVR - BlackRock iShares Silver Bullion ETF Hedged: Bought 100.0000 shares at $53</td>
+</tr>
+<tr>
+<td>2026-01-29</td>
+<td>TFSA</td>
+<td>CAD</td>
+<td>BUY</td>
+<td>SCZ</td>
+<td style="text-align: right;">-2,180.00</td>
+<td>4248918470374489292</td>
+<td>SCZ - Santacruz Silver Mining Limited: Bought 100.0000 shares at $21.80 per shar</td>
+</tr>
+</tbody>
+</table>
+<h2>2) Contribution / deposit checklist (heuristic)</h2>
+<p>No cash-in rows detected in this period.</p>
+<h2>3) Passive income snapshot</h2>
+<table>
+<thead>
+<tr>
+<th>Account</th>
+<th>Currency</th>
+<th style="text-align: right;">Dividends</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FHSA</td>
+<td>CAD</td>
+<td style="text-align: right;">136.04</td>
+</tr>
+<tr>
+<td>Non-registered</td>
+<td>CAD</td>
+<td style="text-align: right;">0.03</td>
+</tr>
+<tr>
+<td>TFSA</td>
+<td>CAD</td>
+<td style="text-align: right;">228.54</td>
+</tr>
+</tbody>
+</table>
+<h2>4) Securities lending / loan activity</h2>
+<p>Check whether any lending activity is expected and aligns with your preferences.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Account</th>
+<th>Tx</th>
+<th>Symbol</th>
+<th style="text-align: right;">Amount</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-12-02</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>AQN</td>
+<td style="text-align: right;">0.00</td>
+<td>AQN - Algonquin Power &amp; Utilities Corp: Loan of 1.0000 shares terminated (executed at 2025</td>
+</tr>
+<tr>
+<td>2025-12-02</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>CVE</td>
+<td style="text-align: right;">0.00</td>
+<td>CVE - Cenovus Energy Inc.: Loan of 1.0000 shares terminated (executed at 2025-12-02)</td>
+</tr>
+<tr>
+<td>2025-12-02</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>TD</td>
+<td style="text-align: right;">0.00</td>
+<td>TD - The Toronto-Dominion Bank: Loan of 1.0000 shares terminated (executed at 2025-12-02)</td>
+</tr>
+<tr>
+<td>2025-12-03</td>
+<td>FHSA</td>
+<td>LOAN</td>
+<td>CNQ</td>
+<td style="text-align: right;">0.00</td>
+<td>CNQ - Canadian Natural Resources Ltd.: 1.0000 Shares on loan (executed at 2025-12-03)</td>
+</tr>
+<tr>
+<td>2025-12-03</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>RCI.B</td>
+<td style="text-align: right;">0.00</td>
+<td>RCI.B - Rogers Communications Inc.: Loan of 2.0000 shares terminated (executed at 2025-12-</td>
+</tr>
+<tr>
+<td>2025-12-05</td>
+<td>FHSA</td>
+<td>RECALL</td>
+<td>CNQ</td>
+<td style="text-align: right;">0.00</td>
+<td>CNQ - Canadian Natural Resources Ltd.: Loan of 1.0000 shares terminated (executed at 2025-</td>
+</tr>
+<tr>
+<td>2025-12-05</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>CNQ</td>
+<td style="text-align: right;">0.00</td>
+<td>CNQ - Canadian Natural Resources Ltd.: Loan of 1.0000 shares terminated (executed at 2025-</td>
+</tr>
+<tr>
+<td>2025-12-05</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>RCI.B</td>
+<td style="text-align: right;">0.00</td>
+<td>RCI.B - Rogers Communications Inc.: 1.0000 Shares on loan (executed at 2025-12-05)</td>
+</tr>
+<tr>
+<td>2025-12-05</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>TD</td>
+<td style="text-align: right;">0.00</td>
+<td>TD - The Toronto-Dominion Bank: Loan of 1.0000 shares terminated (executed at 2025-12-05)</td>
+</tr>
+<tr>
+<td>2025-12-08</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>RCI.B</td>
+<td style="text-align: right;">0.00</td>
+<td>RCI.B - Rogers Communications Inc.: Loan of 1.0000 shares terminated (executed at 2025-12-</td>
+</tr>
+<tr>
+<td>2025-12-08</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>ENB</td>
+<td style="text-align: right;">0.00</td>
+<td>ENB - Enbridge Inc: Loan of 2.0000 shares terminated (executed at 2025-12-08)</td>
+</tr>
+<tr>
+<td>2025-12-08</td>
+<td>FHSA</td>
+<td>RECALL</td>
+<td>ENB</td>
+<td style="text-align: right;">0.00</td>
+<td>ENB - Enbridge Inc: Loan of 2.0000 shares terminated (executed at 2025-12-08)</td>
+</tr>
+<tr>
+<td>2025-12-08</td>
+<td>FHSA</td>
+<td>RECALL</td>
+<td>CNQ</td>
+<td style="text-align: right;">0.00</td>
+<td>CNQ - Canadian Natural Resources Ltd.: Loan of 1.0000 shares terminated (executed at 2025-</td>
+</tr>
+<tr>
+<td>2025-12-08</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>CVE</td>
+<td style="text-align: right;">0.00</td>
+<td>CVE - Cenovus Energy Inc.: 1.0000 Shares on loan (executed at 2025-12-08)</td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>CVE</td>
+<td style="text-align: right;">0.00</td>
+<td>CVE - Cenovus Energy Inc.: Loan of 1.0000 shares terminated (executed at 2025-12-09)</td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>RCI.B</td>
+<td style="text-align: right;">0.00</td>
+<td>RCI.B - Rogers Communications Inc.: Loan of 1.0000 shares terminated (executed at 2025-12-</td>
+</tr>
+<tr>
+<td>2025-12-10</td>
+<td>FHSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 19.0000 Shares on loan (executed at 2025-12-10)</td>
+</tr>
+<tr>
+<td>2025-12-10</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>CVE</td>
+<td style="text-align: right;">0.00</td>
+<td>CVE - Cenovus Energy Inc.: 1.0000 Shares on loan (executed at 2025-12-10)</td>
+</tr>
+<tr>
+<td>2025-12-10</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 26.0000 Shares on loan (executed at 2025-12-10)</td>
+</tr>
+<tr>
+<td>2025-12-11</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 6.0000 Shares on loan (executed at 2025-12-11)</td>
+</tr>
+<tr>
+<td>2025-12-11</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 1.0000 Shares on loan (executed at 2025-12-11)</td>
+</tr>
+<tr>
+<td>2025-12-11</td>
+<td>FHSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 4.0000 Shares on loan (executed at 2025-12-11)</td>
+</tr>
+<tr>
+<td>2025-12-11</td>
+<td>FHSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 1.0000 Shares on loan (executed at 2025-12-11)</td>
+</tr>
+<tr>
+<td>2025-12-11</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: 1.0000 Shares on loan (executed at 2025-12-11)</td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: Loan of 1.0000 shares terminated (executed at 2025-12-12)</td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>FHSA</td>
+<td>RECALL</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: Loan of 1.0000 shares terminated (executed at 2025-12-12)</td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>FHSA</td>
+<td>RECALL</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: Loan of 23.0000 shares terminated (executed at 2025-12-12)</td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>TFSA</td>
+<td>LOAN</td>
+<td>AQN</td>
+<td style="text-align: right;">0.00</td>
+<td>AQN - Algonquin Power &amp; Utilities Corp: 2.0000 Shares on loan (executed at 2025-12-12)</td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>CVE</td>
+<td style="text-align: right;">0.00</td>
+<td>CVE - Cenovus Energy Inc.: Loan of 1.0000 shares terminated (executed at 2025-12-12)</td>
+</tr>
+<tr>
+<td>2025-12-12</td>
+<td>TFSA</td>
+<td>RECALL</td>
+<td>T</td>
+<td style="text-align: right;">0.00</td>
+<td>T - Telus Corp.: Loan of 1.0000 shares terminated (executed at 2025-12-12)</td>
+</tr>
+</tbody>
+</table>
+<h2>5) Ops alerts (review queue)</h2>
+<h3>Anomalies</h3>
+<ul>
+<li><strong>MEDIUM</strong> 2025-12-01 — FHSA: amount_outlier — Amount is unusually large relative to this account/currency baseline; sanity-check intent. (event_id: <code>5230537070988915028</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-01 — FHSA: amount_outlier — Amount is unusually large relative to this account/currency baseline; sanity-check intent. (event_id: <code>10252368639109764180</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-01 — FHSA: amount_outlier — Amount is unusually large relative to this account/currency baseline; sanity-check intent. (event_id: <code>9542609574015899244</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-03 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>14949206729639709047</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-05 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>15265671073599854392</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-08 — FHSA: amount_outlier — Amount is unusually large relative to this account/currency baseline; sanity-check intent. (event_id: <code>906807011214662696</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-08 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>15515537693683610199</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-08 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>13166591734389256163</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-10 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>7731487621207242389</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-11 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>14739858535571462482</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-11 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>9102963414537640239</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-12 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>5805253248285123386</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-12 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>11734851824989635046</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-16 — FHSA: amount_outlier — Amount is unusually large relative to this account/currency baseline; sanity-check intent. (event_id: <code>8110392910477287256</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-16 — FHSA: amount_outlier — Amount is unusually large relative to this account/currency baseline; sanity-check intent. (event_id: <code>5480657226429580916</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-16 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>8033139212349339329</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-17 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>8922925301747838754</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-18 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>6822609892107684038</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-19 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>10542771200006592042</code>)</li>
+<li><strong>MEDIUM</strong> 2025-12-22 — FHSA: unexpected_currency — Currency differs from the most common currency for this account (expected CAD). (event_id: <code>1587715596851842887</code>)</li>
+</ul>
+<h2>6) Why these suggestions (reasoning)</h2>
+<ul>
+<li>This pack prioritizes <em>irreversible risk</em>: trades/sells are always human decisions.</li>
+<li>Cash-in rows are treated as contribution events for registered accounts; the AI tracks the ops workflow, not CRA room.</li>
+<li>Alerts are conservative and transparent; feedback lets you suppress expected patterns without hiding genuine surprises.</li>
+</ul>
+<h2>7) Next steps</h2>
+<ul>
+<li>Spot-check 3–5 ledger rows against Wealthsimple.</li>
+<li>If alerts are noisy, mark them in <code>feedback.csv</code> and rerun.</li>
+<li>Add holdings snapshots later for real concentration risk (portfolio-level), not just trade activity.</li>
+</ul>
+</div>
+
+  </div>
+</body>
+</html>

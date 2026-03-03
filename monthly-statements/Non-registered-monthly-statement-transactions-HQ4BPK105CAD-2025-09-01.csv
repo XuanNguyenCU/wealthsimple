@@ -1,0 +1,4 @@
+"date","transaction","description","amount","balance","currency"
+"2025-09-15","FPLINT","Stock lending monthly interest payment, FX Rate: 1.3769","0.01","3867.71","CAD"
+"2025-09-17","SELL","TSLA - Tesla Inc: Sold 1.0000 shares (executed at 2025-09-16), FX Rate: 1.3479","564.99","4432.7","CAD"
+"2025-09-23","SELL","NVDA - NVIDIA Corp: Sold 1.0000 shares (executed at 2025-09-22), FX Rate: 1.3531","238.26","4670.96","CAD"

@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Wealthsimple Ops Copilot (Local)</title>
+<link rel='stylesheet' href='styles.css'/>
+</head>
+<body>
+  <div class='container'>
+    
+<div class='header'>
+  <div><a href='index.html'>&larr; Home</a></div>
+  <h1 style='margin:0'>Anomaly Report</h1>
+  <small><a href='daily_brief.html'>Daily Brief</a> &nbsp;|&nbsp; <a href='monthly_summary.html'>Monthly Summary</a> &nbsp;|&nbsp; <a href='action_pack.html'>Action Pack</a> &nbsp;|&nbsp; <a href='anomaly_report.html'>Anomaly Report</a></small>
+</div>
+<div class='card'>
+<h1>Anomaly Report (2025-12-01 to 2026-01-30)</h1>
+<p>This is a <em>review queue</em>. Use <code>feedback.csv</code> to mark items as <code>false_positive</code>, <code>expected</code>, or <code>confirmed</code>.</p>
+<h2>Summary</h2>
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Kind</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>medium</td>
+<td>amount_outlier</td>
+<td style="text-align: right;">84</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>unexpected_currency</td>
+<td style="text-align: right;">73</td>
+</tr>
+</tbody>
+</table>
+<h2>Why these were flagged (reasoning)</h2>
+<ul>
+<li>Missing balances: reduces reliability of any downstream forecasting.</li>
+<li>Unexpected currency: often indicates FX conversion or a non-default currency cash leg.</li>
+<li>Amount outliers: detected using a robust baseline (median + MAD) per account/currency.</li>
+</ul>
+<h2>Details (first 50)</h2>
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Date</th>
+<th>Account</th>
+<th>Kind</th>
+<th>Event ID</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>medium</td>
+<td>2025-12-01</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>5230537070988915028</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-01</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>10252368639109764180</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-01</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>9542609574015899244</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-03</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>14949206729639709047</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-05</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>15265671073599854392</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-08</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>906807011214662696</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-08</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>15515537693683610199</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-08</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>13166591734389256163</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-10</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>7731487621207242389</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-11</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>14739858535571462482</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-11</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>9102963414537640239</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-12</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>5805253248285123386</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-12</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>11734851824989635046</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-16</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>8110392910477287256</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-16</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>5480657226429580916</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-16</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>8033139212349339329</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-17</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>8922925301747838754</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-18</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>6822609892107684038</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-19</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>10542771200006592042</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-22</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>1587715596851842887</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-23</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>10912595848722968316</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-24</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>8577874112453213672</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-26</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>6686084538444973929</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-29</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>15789525258895017808</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-30</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>11364165589396691982</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-31</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>17411863879175899652</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-31</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>10875736609326861808</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-31</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>6781930271943083896</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2025-12-31</td>
+<td>FHSA</td>
+<td>unexpected_currency</td>
+<td>10441798315858243337</td>
+<td>Currency differs from the most common currency for this account (expected CAD).</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-02</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>3062875295850547594</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-02</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>10308738186410208349</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-05</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>8286267072840858473</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-05</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>6075946360350715304</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-06</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>9581527573861782767</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-06</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>4473364834202777359</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-07</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>14029945829489069235</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-07</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>11513340671357976146</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-07</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>10924210488122025594</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-07</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>15007523918414096737</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-14</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>6036790248175744960</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-19</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>14592747806508130595</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-19</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>13725265762772336598</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-19</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>5840867934625185282</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-22</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>17591469793712176500</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-23</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>14805994929020097482</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-23</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>11930650011940828660</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-27</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>14009720481904989394</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-27</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>17660260740587569665</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-27</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>5636664404800404453</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>2026-01-28</td>
+<td>FHSA</td>
+<td>amount_outlier</td>
+<td>8949923345617997505</td>
+<td>Amount is unusually large relative to this account/currency baseline; sanity-check intent.</td>
+</tr>
+</tbody>
+</table>
+<h3>How to give feedback</h3>
+<p>Append rows to <code>feedback.csv</code> with:
+- <code>event_id</code>: from the table above
+- <code>kind</code>: anomaly kind (e.g., <code>amount_outlier</code>)
+- <code>verdict</code>: <code>false_positive</code> / <code>expected</code> / <code>confirmed</code>
+- <code>note</code>: optional explanation</p>
+</div>
+
+  </div>
+</body>
+</html>

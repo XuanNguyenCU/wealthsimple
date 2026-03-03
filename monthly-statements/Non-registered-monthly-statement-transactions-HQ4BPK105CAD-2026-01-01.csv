@@ -1,0 +1,5 @@
+"date","transaction","description","amount","balance","currency"
+"2026-01-08","SELL","AMZN - Amazon.com Inc.: Sold 7.0000 shares at $245.00 per share (executed at 2026-01-07), FX Rate: 1.3575","2328.2","6765.25","CAD"
+"","","","","",""
+"2026-01-27","SELL","NVDA - NVIDIA Corp: Sold 2.0000 shares at $187.17 per share (executed at 2026-01-26)","374.34","374.34","USD"
+"2026-01-29","SELL","AMZN - Amazon.com Inc.: Sold 2.0000 shares at $247.00 per share (executed at 2026-01-28)","494.0","868.34","USD"
